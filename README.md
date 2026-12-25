@@ -14,7 +14,7 @@ The training period is 2010–2017. I left 2018 unused and used 2019–June 2025
 
 Both fitted models ranked reports better than the historical baseline by average precision and produced higher pooled probability error by Brier score. I recommended deferring pilot funding pending verification of publication dates, bank histories, and a new evaluation period.
 
-![Pooled retrospective holdout Brier scores](figures/06_brier.png)
+
 ![Pooled retrospective holdout Brier scores](06_brier.png)
 
 The full [metrics](model_metrics.csv) also include an always-zero reference and an early-reporting-exit sensitivity analysis. [Audit totals](audit.csv) document the cohort, and [annual counts](annual_counts.csv) cover the six complete test years.
