@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+FDIC_Financials_2010_2025.csv
+download-data.csv
+holdout_predictions.csv
